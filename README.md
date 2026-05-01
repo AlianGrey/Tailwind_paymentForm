@@ -1,46 +1,72 @@
-# React + TypeScript + Vite
-Simple Payment Form
+# 💳 Simple Payment Form
+
+## 📌 Overview
+A modern and responsive payment form built with **React + TypeScript**, styled using **Tailwind CSS** and bundled with **Vite**.  
+The project focuses on clean UI, reusable components, and fast development workflow.
 
 
-A simple payment form built with React, styled with Tailwind CSS, and bundled using Vite. The project uses Bun as the development server and package manager for fast and modern workflows.
+## 🌐 Demo
+https://aliangrey.github.io/Tailwind_paymentForm/
 
-Features
+---
 
-Responsive and mobile-friendly form
+## ✨ Features
+- 📱 Fully responsive design (mobile-first)
+- 🎨 Styled with Tailwind CSS (utility-first approach)
+- ⚛️ React + TypeScript for type-safe components
+- ⚡ Fast development with Vite
+- 🔧 Easy to extend with new fields or payment methods
+- 🧩 Clean and modular component structure
 
-Atomic styling with Tailwind CSS
+---
 
-Easy to extend with new form fields or payment methods
+## 🛠 Tech Stack
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- Bun (package manager & dev runtime)
 
-Fast development server with Bun + Vite
-git
-Technologies Used
+---
 
-React – UI library for building components
+### 📸 Screenshot
+```md
+![Preview](public/screenshot.png)
+```
 
-Tailwind CSS – atomic CSS framework for styling
+---
 
-Vite – fast bundler and dev server
+## 🚀 Getting Started
 
-Bun – lightweight runtime and package manager
-
-Getting Started
-1. Clone the repository
+### 1. Clone repository
+```bash 
 git clone https://github.com/username/simple-payment-form.git
 cd simple-payment-form
-
+```
 2. Install dependencies
+```bash
 bun install
-
-3. Run the development server
+```
+3. Run development server
+```bash
 bun dev
+```
 
+Then open:
+```bash
+http://localhost:5173
+```
 
-Open http://localhost:5173
- in your browser.
+## 📬 Contact
+- GitHub: [AlianGrey](https://github.com/AlianGrey)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/kostrikinaelena/)
+- Email: ek371117@gmail.com
 
-License
+## 🎯 Purpose of the Project
 
-This project is licensed under the MIT License.
+This project was created to practice:
 
-
+building forms in React
+working with TypeScript
+using Tailwind CSS for UI design
+setting up modern tooling with Vite + Bun

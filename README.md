@@ -30,9 +30,7 @@ https://aliangrey.github.io/Tailwind_paymentForm/
 ---
 
 ### 📸 Screenshot
-```md
 ![Preview](public/screenshot.png)
-```
 
 ---
 
@@ -61,6 +59,8 @@ http://localhost:5173
 - GitHub: [AlianGrey](https://github.com/AlianGrey)
 - LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/kostrikinaelena/)
 - Email: ek371117@gmail.com
+
+---
 
 ## 🎯 Purpose of the Project
 
